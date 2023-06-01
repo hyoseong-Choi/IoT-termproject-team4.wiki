@@ -89,3 +89,15 @@ Response Body
 > 전진거리
 미터 단위,소수점 없음
 >
+
+<br>
+<br>
+
+### **API 문서**
+<img width="600" alt="Screenshot 2023-06-01 at 4 28 55 PM" src="https://github.com/akdntmrkdjqtsp/IoT-termproject-team4/assets/51287461/7c39b6e2-c9ad-4f99-8ae3-3e3c4b1ecf3f">
+
+
+### **앱 실행화면**
+
+<img src="https://github.com/akdntmrkdjqtsp/IoT-termproject-team4/assets/51287461/c7593498-f77f-4e2d-a096-bfd5c6fc6379" width="300px" />
+<img src="https://github.com/akdntmrkdjqtsp/IoT-termproject-team4/assets/51287461/e8c404f0-1ca8-477f-b0f0-2f2437f1f8c2" width="300px" />
