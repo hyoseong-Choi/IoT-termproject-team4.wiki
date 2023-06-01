@@ -1,4 +1,9 @@
 # Server
+컨테이너 안정성 문제로 인하여 K8s 사용
+
+<img width="682" alt="Screenshot 2023-06-01 at 4 19 37 PM" src="https://github.com/akdntmrkdjqtsp/IoT-termproject-team4/assets/51287461/c2020fcd-7d3d-45eb-b751-12680cc68143">
+
+
 4, 5층 학습 진행
 labeling 진행하여 MongoDB에 저장
 
