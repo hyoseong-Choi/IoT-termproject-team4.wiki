@@ -15,7 +15,7 @@ POST **`/find/{destination}`**
 
 현재 위치의 AP RSSI 정보와 목적지 이름을 받으면 이를 토대로 현재 위치를 알아내고, 도착점까지의 경로를 다익스트라로 찾아냄.
 
-다익스트라를 이용한 알고리즘 코드
+- 다익스트라를 이용한 알고리즘 코드
 ```python
 def get_directions(current_location: str, destination: str) -> List[Dict[str, str]]:
     with open('map.json', 'r') as f:
